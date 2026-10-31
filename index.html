@@ -10,13 +10,115 @@
 
 .project-fit{max-width:100%;overflow:hidden}.card h3{line-height:1.25}.card p{line-height:1.65}.chips{max-width:100%}
 </style>
+
+
+
+
+
+
+
+<style>
+/* Theme-consistent Technical Interests */
+.interests-section { margin-top: 0; }
+.interest-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+.interest-item {
+  padding: 15px 18px;
+  border: 1px solid rgba(120,255,220,.16);
+  border-radius: 12px;
+  background: rgba(255,255,255,.02);
+  color: var(--text, #d8e1e8);
+  line-height: 1.35;
+}
+
+/* Achievements & Publications — same dark language as Projects */
+#achievements .achievement-card {
+  margin-top: 18px;
+  padding: 26px;
+  border: 1px solid rgba(120,255,220,.16);
+  border-radius: 18px;
+  background: linear-gradient(145deg, rgba(18,25,31,.96), rgba(10,14,18,.96));
+  color: var(--text, #d8e1e8);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.025);
+}
+#achievements .achievement-card h3 {
+  margin: 9px 0 11px;
+  color: var(--heading, #f2f7fa);
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  line-height: 1.25;
+}
+#achievements .achievement-card p {
+  color: var(--muted, #9baab5);
+  line-height: 1.7;
+  margin: 0;
+}
+#achievements .achievement-label {
+  color: #75f6d2;
+  font-size: .74rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+#achievements .tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+#achievements .tags span {
+  color: #a9f9e4;
+  background: rgba(117,246,210,.07);
+  border: 1px solid rgba(117,246,210,.15);
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: .76rem;
+}
+@media (max-width:800px) {
+  .interest-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:520px) {
+  .interest-grid { grid-template-columns: 1fr; }
+}
+</style>
+
 </head>
 <body>
-<header class="nav"><div class="wrap" style="display:flex;align-items:center;justify-content:space-between;width:100%"><a class="logo" href="#home">sandhya.dev</a><nav class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#interests">Interests</a><a href="#certifications">Certifications</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav></div></header>
+<header class="nav"><div class="wrap" style="display:flex;align-items:center;justify-content:space-between;width:100%"><a class="logo" href="#home">sandhya.dev</a><nav class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a>
+<a href="#interests">Interests</a>
+<a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav></div></header>
 <main id="home">
 <section class="hero wrap"><div><div class="eyebrow">COMPUTER SCIENCE • SOFTWARE • DATA • AI</div><h1>Hi, I'm <span>Sandhya</span>.<br/>I build with code, data & AI.</h1><p>B.Tech CSE graduate focused on software development, data analytics and AI/ML. I enjoy solving practical problems, learning new technologies and building projects that turn ideas into useful products.</p><div class="buttons"><a class="btn" href="#projects">View Projects ↗</a><a class="btn secondary" href="mailto:sandhyapulivarthi6@gmail.com">Hire Me ↗</a></div></div></section>
 <section class="section" id="about"><div class="wrap"><div class="section-title"><span class="num">01</span><h2>About</h2></div><div class="card"><p>I’m a Computer Science & Engineering graduate from Velagapudi Ramakrishna Siddhartha Engineering College, with hands-on work across Python, Java, SQL, data analysis, machine learning and web technologies. My current goal is to grow into a strong software/data/AI professional and work on real-world products.</p></div></div></section>
 <section class="section" id="skills"><div class="wrap"><div class="section-title"><span class="num">02</span><h2>Skills</h2></div><div class="skills"><div class="skillbox"><h3>Languages</h3><p>Java · Python · C · SQL</p></div><div class="skillbox"><h3>Data & AI</h3><p>Pandas · NumPy · Scikit-learn · Matplotlib · Machine Learning · NLP</p></div><div class="skillbox"><h3>Development</h3><p>REST APIs · Streamlit · Gradio · GitHub · HTML · CSS · JavaScript</p></div><div class="skillbox"><h3>Databases</h3><p>SQL · PL/SQL · MongoDB</p></div><div class="skillbox"><h3>Cloud & Tools</h3><p>AWS · Google Cloud · Cloud Fundamentals · Git · REST APIs</p></div><div class="skillbox"><h3>Analytics</h3><p>Microsoft Excel · Tableau / Power BI · Data Visualization</p></div></div></div></section>
+<section id="interests" class="interests-section">
+  <div class="section-heading">
+    <span>03</span>
+    <h2>Technical Interests</h2>
+  </div>
+  <div class="interest-grid">
+    <div class="interest-item">Machine Learning</div>
+    <div class="interest-item">Deep Learning</div>
+    <div class="interest-item">Natural Language Processing</div>
+    <div class="interest-item">Generative AI</div>
+    <div class="interest-item">LLM Applications</div>
+    <div class="interest-item">Data Analytics</div>
+    <div class="interest-item">A/B Testing</div>
+    <div class="interest-item">Statistical Analysis</div>
+    <div class="interest-item">Predictive Analytics</div>
+    <div class="interest-item">Data Visualization</div>
+    <div class="interest-item">DSA &amp; Problem Solving</div>
+    <div class="interest-item">REST APIs</div>
+    <div class="interest-item">Full-Stack Development</div>
+    <div class="interest-item">Cloud Computing</div>
+  </div>
+</section>
+
+
+
 
 <section class="section" id="projects"><div class="wrap"><div class="section-title"><span class="num">03</span><h2>Featured Projects</h2></div><div class="grid">
 <div class="card"><div class="tagline">01 • AI / NLP</div><h3>AI Resume Analyzer &amp; Job Matcher</h3><p>AI-powered resume analysis platform that parses resumes, extracts skills, compares profiles with job descriptions using semantic similarity, identifies missing skills, evaluates ATS compatibility, and generates actionable improvement recommendations.</p><div class="chips"><span class="chip">Python</span><span class="chip">NLP</span><span class="chip">Embeddings</span><span class="chip">Streamlit</span><span class="chip">ML</span></div></div>
@@ -29,17 +131,36 @@
 <section class="section" id="experience"><div class="wrap"><div class="section-title"><span class="num">04</span><h2>Experience</h2></div><div class="timeline"><div class="item"><h3>AI-ML Virtual Internship</h3><div class="org">AICTE • EduSkills</div><div class="date">2025</div><ul><li>Completed practical AI/ML learning modules with hands-on assignments and project-based tasks.</li><li>Strengthened fundamentals in machine learning, model building and applied AI workflows.</li></ul></div><div class="item"><h3>Cloud Computing Internship</h3><div class="org">Slash Mark IT Solutions</div><div class="date">2025</div><ul><li>Worked on cloud computing concepts, services and practical cloud-based workflows.</li><li>Built <strong>EventNotifier</strong>, a serverless event reminder application using AWS, API Gateway, Lambda and SAM, with an HTML interface and email reminder workflow.</li></ul></div></div></div></section>
 <section class="section"><div class="wrap"><div class="section-title"><span class="num">05</span><h2>Education</h2></div><div class="card"><div class="tagline">2022 — 2026</div><h3>B.Tech — Computer Science & Engineering</h3><p>Velagapudi Ramakrishna Siddhartha Engineering College (VRSEC), Vijayawada</p></div></div></section>
 <section class="section" id="certifications"><div class="wrap"><div class="section-title"><span class="num">06</span><h2>Certifications</h2></div><div class="grid"><div class="card"><div class="tagline">GOOGLE CLOUD</div><h3>Associate Cloud Engineer</h3><p>Cloud infrastructure, deployment and Google Cloud fundamentals.</p><div class="chips"><span class="chip">Google Cloud</span><span class="chip">Cloud</span></div></div><div class="card"><div class="tagline">AWS</div><h3>Cloud Practitioner Essentials</h3><p>Foundational knowledge of AWS services, cloud concepts, security and core infrastructure.</p><div class="chips"><span class="chip">AWS</span><span class="chip">Cloud Fundamentals</span></div></div><div class="card"><div class="tagline">SCALER</div><h3>Java Fundamentals</h3><p>Core Java programming fundamentals and problem-solving concepts.</p><div class="chips"><span class="chip">Java</span></div></div><div class="card"><div class="tagline">HACKERRANK</div><h3>Java Fundamentals</h3><p>Java fundamentals certification covering programming and problem-solving skills.</p><div class="chips"><span class="chip">Java</span><span class="chip">Problem Solving</span></div></div><div class="card"><div class="tagline">EDX</div><h3>Data Science with Python</h3><p>Python-based data science concepts, analysis and practical data workflows.</p><div class="chips"><span class="chip">Python</span><span class="chip">Data Science</span></div></div></div></div></section>
-<section class="section" id="achievements"><div class="wrap"><div class="section-title"><span class="num">07</span><h2>Achievements & Publications</h2></div><div class="grid"><div class="card"><p>Paper presented/published in the <strong>2025 6th International Conference on Mobile Computing and Sustainable Informatics (ICMCSI)<div class="chips"><span class="chip">ICMCSI 2025</span><span class="chip">Research Paper</span></div></div><div class="card"><div class="tagline">SCOPUS • HINWEIS</div><h3>Contextual Cyberbullying Detection</h3><p>Contextual Cyberbullying Detection project associated with a <strong>Scopus-indexed publication in HINWEIS</strong>.</p><div class="chips"><span class="chip">Scopus</span><span class="chip">HINWEIS</span><span class="chip">NLP</span></div></div></div></div></section>
-<section id="interests">
-  <div class="section-heading"><span>07</span><h2>Technical Interests</h2></div>
-  <div class="interest-list">
-    <span>Machine Learning</span><span>Deep Learning</span><span>NLP</span>
-    <span>Generative AI</span><span>LLM Applications</span><span>Data Analytics</span>
-    <span>A/B Testing</span><span>Statistical Analysis</span><span>Predictive Analytics</span>
-    <span>Data Visualization</span><span>DSA &amp; Problem Solving</span>
-    <span>REST APIs</span><span>Full-Stack Development</span><span>Cloud Computing</span>
+
+<section id="achievements">
+  <div class="section-heading">
+    <span>08</span>
+    <h2>Achievements &amp; Publications</h2>
   </div>
+
+  <article class="achievement-card">
+    <div class="achievement-label">IEEE • ICMCSI 2025</div>
+    <h3>Smart Energy Meter for Accurate Billing and Immediate Tamper Detection</h3>
+    <p>
+      IEEE conference paper presentation on an IoT-based smart energy monitoring
+      and tamper-detection system using PZEM-004T, Arduino UNO, GSM, LCD and
+      vibration sensing.
+    </p>
+    <div class="tags"><span>Smart Energy Meter</span><span>IEEE</span><span>ICMCSI 2025</span><span>IoT</span></div>
+  </article>
+
+  <article class="achievement-card">
+    <div class="achievement-label">SCOPUS • HINWEIS</div>
+    <h3>Contextual Cyberbullying Detection</h3>
+    <p>
+      Contextual Cyberbullying Detection project associated with a
+      Scopus-indexed publication in HINWEIS.
+    </p>
+    <div class="tags"><span>Scopus</span><span>HINWEIS</span><span>NLP</span></div>
+  </article>
 </section>
+
+
 <section class="section" id="contact"><div class="wrap"><div class="section-title"><span class="num">09</span><h2>Contact</h2></div><div class="contact"><div><h3>Let's build something useful.</h3><p>Email: <a class="smalllink" href="mailto:sandhyapulivarthi6@gmail.com">sandhyapulivarthi6@gmail.com</a><br/>Phone: <a class="smalllink" href="tel:+919542798136">+91 95427 98136</a></p></div><div class="buttons"><a class="btn" href="mailto:sandhyapulivarthi6@gmail.com">Email ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/sandhya-pulivarthi/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn secondary" href="https://github.com/sandhya-pulivarthi" target="_blank" rel="noopener">GitHub ↗</a></div></div></div></section>
 </main>
 <footer class="footer"><div class="wrap">© 2026 Sandhya Pulivarthi · Built with HTML & CSS</div></footer>
